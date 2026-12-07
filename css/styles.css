@@ -61,10 +61,17 @@ body {
   padding: 0 2em;
 }
 
+picture {
+  display: contents;
+}
+
 .image {
   position: relative;
   top: -2em;
-  max-height: 18em;
+  height: 18em;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
   margin: auto;
   grid-column: 1;
   grid-row: 1;
