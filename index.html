@@ -1,7 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="utf-8">
     <title>vote for us! - firestarter</title>
     <meta name="theme-color" content="#ff855c">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,25 +18,25 @@
         <img class="image" src="img/happy_ghast.gif" alt="" width="795" height="833">
       </picture>
       <div class="buttons">
-        <h3>Vote for us!</h3>
+        <h1>Vote for us!</h1>
         <h4>Each vote rewards you with a Flare and money!</h4>
         <br/>
         <h4 style="color: var(--text-secondary-color);">Vote on at least 5 sites to increase your <span class="streak">streak</span> and earn more rewards for future votes! 💸</h4>        
         <br/>
-        <a class="site-button" href="https://minecraft-mp.com/server/232422/vote" target="_blank">1</a>
-        <a class="site-button" href="https://www.minerank.com/firestarter/vote" target="_blank">2</a>
-        <a class="site-button" href="https://minecraft.buzz/vote/1524" target="_blank">3</a>
-        <a class="site-button" href="https://minecraftservers.org/vote/562392" target="_blank">4</a>
-        <a class="site-button" href="https://minecraft-server-list.com/server/445696/vote/" target="_blank">5</a>
-        <a class="optional site-button" href="https://minecraftpocket-servers.com/server/125040/vote/" target="_blank">6</a>
-        <a class="optional site-button" href="https://topminecraftservers.org/vote/7919" target="_blank">7</a>
-        <a class="reddit-post" href="https://www.reddit.com/r/mcservers/comments/1vjzruu" target="_blank">
+        <a class="site-button" href="https://minecraft-mp.com/server/232422/vote" target="_blank" rel="noopener" title="minecraft-mp.com" aria-label="Vote on minecraft-mp.com (opens in a new tab)">1</a>
+        <a class="site-button" href="https://www.minerank.com/firestarter/vote" target="_blank" rel="noopener" title="Minerank" aria-label="Vote on Minerank (opens in a new tab)">2</a>
+        <a class="site-button" href="https://minecraft.buzz/vote/1524" target="_blank" rel="noopener" title="minecraft.buzz" aria-label="Vote on minecraft.buzz (opens in a new tab)">3</a>
+        <a class="site-button" href="https://minecraftservers.org/vote/562392" target="_blank" rel="noopener" title="minecraftservers.org" aria-label="Vote on minecraftservers.org (opens in a new tab)">4</a>
+        <a class="site-button" href="https://minecraft-server-list.com/server/445696/vote/" target="_blank" rel="noopener" title="minecraft-server-list.com" aria-label="Vote on minecraft-server-list.com (opens in a new tab)">5</a>
+        <a class="optional site-button" href="https://minecraftpocket-servers.com/server/125040/vote/" target="_blank" rel="noopener" title="minecraftpocket-servers.com" aria-label="Vote on minecraftpocket-servers.com (opens in a new tab)">6</a>
+        <a class="optional site-button" href="https://topminecraftservers.org/vote/7919" target="_blank" rel="noopener" title="topminecraftservers.org" aria-label="Vote on topminecraftservers.org (opens in a new tab)">7</a>
+        <a class="reddit-post" href="https://www.reddit.com/r/mcservers/comments/1vjzruu" target="_blank" rel="noopener">
           📰 React on our Reddit ad!
         </a>
 
         <h4 style="color: var(--text-secondary-color);">Having trouble? Try using one of these backup sites:</h4>       
-        <a class="optional site-button" href="https://www.curseforge.com/servers/minecraft/game/firestarter/vote" target="_blank">8</a>
-        <a class="optional site-button" href="https://www.minecraftiplist.com/server/firestarter-27474/vote" target="_blank">9</a>
+        <a class="optional site-button" href="https://www.curseforge.com/servers/minecraft/game/firestarter/vote" target="_blank" rel="noopener" title="CurseForge" aria-label="Vote on CurseForge (opens in a new tab)">8</a>
+        <a class="optional site-button" href="https://www.minecraftiplist.com/server/firestarter-27474/vote" target="_blank" rel="noopener" title="minecraftiplist.com" aria-label="Vote on minecraftiplist.com (opens in a new tab)">9</a>
       </div>
     </div>
     <!--
@@ -60,7 +61,7 @@
         let element = elements[i]
 
         element.addEventListener("click", () => {
-          element.style.background = "#4ade80"
+          element.classList.add("voted")
         })
       }
     </script>
