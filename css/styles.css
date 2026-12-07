@@ -1,29 +1,33 @@
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;600&display=swap');
 
 :root {
   --text-color: #d3d3d3;
   --text-secondary-color: #bfbfbf;
 }
 
+h1,
 h3,
 h4 {
   margin: 0 0 8px 0;
 }
 
+h1,
 h3,
 h4,
 a,
 p,
 code {
-  font-family: "Lexend";
+  font-family: "Lexend", system-ui, sans-serif;
 }
 
+h1,
 h3,
 h4,
 a {
   color: #a3a3a3;
 }
 
+h1,
 h3 {
   font-weight: 600;
   font-size: 1.7em;
@@ -54,6 +58,7 @@ body {
 
 .content {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   margin: 0 auto;
   max-width: 38em;
   column-gap: 2em;
@@ -61,10 +66,17 @@ body {
   padding: 0 2em;
 }
 
+picture {
+  display: contents;
+}
+
 .image {
   position: relative;
   top: -2em;
-  max-height: 18em;
+  height: 18em;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
   margin: auto;
   grid-column: 1;
   grid-row: 1;
@@ -97,11 +109,17 @@ body {
   color: white;
 }
 
+.site-button.voted,
+.site-button.voted:hover {
+  background: #4ade80;
+  color: #052e16;
+}
+
 .reddit-post {
   margin-top: 1em;
   margin-bottom: 2em;
   float: none;
-  color: white;
+  color: #1a1a1a;
   cursor: pointer;
   display: inline-block;
   background: #f86a23ff;
@@ -110,7 +128,9 @@ body {
   box-shadow: 0 2px 15px 0 rgb(0 0 0 / 2%);
   text-decoration: none;
   transition: background 0.3s ease;
-  width: 16em;
+  width: calc(16em + 20px);
+  max-width: 100%;
+  box-sizing: border-box;
   text-align: center;
 
   animation: smooth-blink 1s infinite alternate;
@@ -119,7 +139,7 @@ body {
 .reddit-post:hover {
   background: #FF4500;
   /*  background: linear-gradient(to right, #FF4621 0%,  #FF9B4F 100%); */
-  color: white;
+  color: #1a1a1a;
 }
 
 .reddit-post-date {
@@ -168,7 +188,7 @@ body {
 /* responsive layout */
 @media only screen and (min-width: 600px) {
   .content {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .image {
@@ -189,5 +209,11 @@ body {
 
   100% {
     filter: brightness(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reddit-post {
+    animation: none;
   }
 }
