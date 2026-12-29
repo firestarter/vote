@@ -42,7 +42,9 @@ code {
 
 body {
   background-color: #1a1a1a;
-  /* height: 100vh; */
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   display: flex;
   flex-direction: column;
@@ -227,6 +229,10 @@ a:focus-visible {
 
 /* responsive layout */
 @media only screen and (min-width: 600px) {
+  body {
+    padding: 2em 0;
+  }
+
   .content {
     grid-template-columns: repeat(2, 1fr);
   }
