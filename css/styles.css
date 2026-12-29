@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
 
 :root {
   --text-color: #d3d3d3;
@@ -15,7 +15,7 @@ h4,
 a,
 p,
 code {
-  font-family: "Lexend";
+  font-family: "Inter", sans-serif;
 }
 
 h3,
@@ -75,65 +75,125 @@ body {
   grid-row: 2;
 }
 
+.intro {
+  margin: 0 0 0.5em 0;
+  font-size: 1.06em;
+  line-height: 1.5;
+  color: var(--text-color);
+}
+
+.secondary {
+  color: var(--text-secondary-color);
+}
+
+.intro strong {
+  font-weight: 600;
+  color: white;
+}
+
+.crate-key {
+  white-space: nowrap;
+}
+
+.crate-key img {
+  width: 1.2em;
+  height: 1.2em;
+  margin-right: 0.25em;
+  vertical-align: -0.2em;
+  image-rendering: pixelated;
+}
+
+.sites {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.intro + .sites {
+  margin-top: 1.5em;
+}
+
+.sites-label {
+  margin: 1.5em 0 0.5em 0;
+  line-height: 1.5;
+  color: var(--text-secondary-color);
+}
+
 .site-button {
-  margin-top: 0.4em;
-  float: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 44px;
   color: white;
-  cursor: pointer;
-  display: inline-block;
-  background: #312c2aff;
+  font-size: 1.1em;
+  font-weight: 600;
+  background: #453d39;
+  border: 1px solid rgb(255 255 255 / 12%);
   border-radius: 0.3em;
-  padding: 10px;
-  box-shadow: 0 2px 15px 0 rgb(0 0 0 / 5%);
   text-decoration: none;
-  transition: background 0.3s ease;
-  width: 1em;
-  text-align: center;
-}
-
-.site-button:hover {
-  background: #3b3634ff;
-  /*  background: linear-gradient(to right, #FF4621 0%,  #FF9B4F 100%); */
-  color: white;
-}
-
-.reddit-post {
-  margin-top: 1em;
-  margin-bottom: 2em;
-  float: none;
-  color: white;
-  cursor: pointer;
-  display: inline-block;
-  background: #f86a23ff;
-  border-radius: 0.3em;
-  padding: 10px;
-  box-shadow: 0 2px 15px 0 rgb(0 0 0 / 2%);
-  text-decoration: none;
-  transition: background 0.3s ease;
-  width: 16em;
-  text-align: center;
-
-  animation: smooth-blink 1s infinite alternate;
-}
-
-.reddit-post:hover {
-  background: #FF4500;
-  /*  background: linear-gradient(to right, #FF4621 0%,  #FF9B4F 100%); */
-  color: white;
-}
-
-.reddit-post-date {
-  position: absolute;
-  margin-left: -0.6em;
-  color: yellow;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .optional {
-  background: #553518;
+  background: #6b4420;
 }
 
-.optional:hover {
-  background: #613d1c;
+.site-button:hover {
+  border-color: #ff9040;
+}
+
+.site-button.clicked {
+  background: #4ade80;
+  color: #1a1a1a;
+}
+
+a:focus-visible {
+  outline: 3px solid #ff9040;
+  outline-offset: 3px;
+}
+
+.socials {
+  display: grid;
+  gap: 0.75em;
+}
+
+.reddit-post,
+.modrinth-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  padding: 10px;
+  color: var(--text-color);
+  font-weight: 600;
+  background: #2a2726;
+  border: 1px solid rgb(255 255 255 / 12%);
+  border-radius: 0.3em;
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.reddit-post:hover {
+  border-color: #ff4500;
+}
+
+.modrinth-button:hover {
+  border-color: #1bd96a;
+}
+
+.reddit-post svg,
+.modrinth-button svg {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.reddit-post svg {
+  fill: #ff4500;
+}
+
+.modrinth-button svg {
+  fill: #1bd96a;
 }
 
 .streak {
@@ -182,12 +242,12 @@ body {
   }
 }
 
-@keyframes smooth-blink {
-  0% {
-    filter: brightness(0.8);
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
   }
 
-  100% {
-    filter: brightness(1);
+  a {
+    transition: none !important;
   }
 }

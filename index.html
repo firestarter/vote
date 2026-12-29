@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <title>vote for us! - firestarter</title>
@@ -12,27 +12,39 @@
 
 <body>
     <div class="content">
-      <img class="image" src="img/happy_ghast.gif">
+      <img class="image" src="img/happy_ghast.gif" alt="A happy ghast wearing goggles">
       <div class="buttons">
         <h3>Vote for us!</h3>
-        <h4>Each vote rewards you with a Flare and money!</h4>
-        <br/>
-        <h4 style="color: var(--text-secondary-color);">Vote on at least 5 sites to increase your <span class="streak">streak</span> and earn more rewards for future votes! 💸</h4>        
-        <br/>
-        <a class="site-button" href="https://minecraft-mp.com/server/232422/vote" target="_blank">1</a>
-        <a class="site-button" href="https://servers-minecraft.net/server-firestarter.24916" target="_blank">2</a>
-        <a class="site-button" href="https://minecraft.buzz/vote/1524" target="_blank">3</a>
-        <a class="site-button" href="https://minecraftservers.org/vote/562392" target="_blank">4</a>
-        <a class="site-button" href="https://minecraft-server-list.com/server/445696/vote/" target="_blank">5</a>
-        <a class="optional site-button" href="https://minecraftpocket-servers.com/server/125040/vote/" target="_blank">6</a>
-        <a class="optional site-button" href="https://topminecraftservers.org/vote/7919" target="_blank">7</a>
-        <a class="reddit-post" href="https://www.reddit.com/r/mcservers/comments/1vjzruu" target="_blank">
-          📰 React on our Reddit ad!
-        </a>
+        <p class="intro">Each vote rewards you with a Flare and in-game money.</p>
+        <p class="intro secondary">5 votes increases your <span class="streak">streak</span> and gets you a <strong class="crate-key"><img src="img/campfire.png" alt="">Vote Crate</strong> key, and 7 votes gets a second key!</p>
 
-        <h4 style="color: var(--text-secondary-color);">Having trouble? Try using one of these backup sites:</h4>       
-        <a class="optional site-button" href="https://www.curseforge.com/servers/minecraft/game/firestarter/vote" target="_blank">8</a>
-        <a class="optional site-button" href="https://www.minecraftiplist.com/server/firestarter-27474/vote" target="_blank">9</a>
+        <div class="sites">
+          <a class="site-button" href="https://minecraft-mp.com/server/232422/vote" title="minecraft-mp.com" aria-label="Vote on minecraft-mp.com" target="_blank">1</a>
+          <a class="site-button" href="https://servers-minecraft.net/server-firestarter.24916" title="servers-minecraft.net" aria-label="Vote on servers-minecraft.net" target="_blank">2</a>
+          <a class="site-button" href="https://minecraft.buzz/vote/1524" title="minecraft.buzz" aria-label="Vote on minecraft.buzz" target="_blank">3</a>
+          <a class="site-button" href="https://minecraftservers.org/vote/562392" title="minecraftservers.org" aria-label="Vote on minecraftservers.org" target="_blank">4</a>
+          <a class="site-button" href="https://minecraft-server-list.com/server/445696/vote/" title="minecraft-server-list.com" aria-label="Vote on minecraft-server-list.com" target="_blank">5</a>
+          <a class="optional site-button" href="https://minecraftpocket-servers.com/server/125040/vote/" title="minecraftpocket-servers.com" aria-label="Vote on minecraftpocket-servers.com" target="_blank">6</a>
+          <a class="optional site-button" href="https://topminecraftservers.org/vote/7919" title="topminecraftservers.org" aria-label="Vote on topminecraftservers.org" target="_blank">7</a>
+        </div>
+
+        <p class="sites-label">Having trouble? Try a backup site:</p>
+        <div class="sites">
+          <a class="optional site-button" href="https://www.curseforge.com/servers/minecraft/game/firestarter/vote" title="curseforge.com" aria-label="Vote on curseforge.com" target="_blank">8</a>
+          <a class="optional site-button" href="https://www.minecraftiplist.com/server/firestarter-27474/vote" title="minecraftiplist.com" aria-label="Vote on minecraftiplist.com" target="_blank">9</a>
+        </div>
+
+        <p class="sites-label">Enjoying the server? Spread the word:</p>
+        <div class="socials">
+          <a class="reddit-post" href="https://www.reddit.com/r/mcservers/comments/1vjzruu" target="_blank">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z"/></svg>
+            React on our Reddit post
+          </a>
+          <a class="modrinth-button" href="https://modrinth.com/server/firestartersmp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.252.004a11.78 11.768 0 0 0-8.92 3.73 11 10.999 0 0 0-2.17 3.11 11.37 11.359 0 0 0-1.16 5.169c0 1.42.17 2.5.6 3.77.24.759.77 1.899 1.17 2.529a12.3 12.298 0 0 0 8.85 5.639c.44.05 2.54.07 2.76.02.2-.04.22.1-.26-1.7l-.36-1.37-1.01-.06a8.5 8.489 0 0 1-5.18-1.8 5.34 5.34 0 0 1-1.3-1.26c0-.05.34-.28.74-.5a37.572 37.545 0 0 1 2.88-1.629c.03 0 .5.45 1.06.98l1 .97 2.07-.43 2.06-.43 1.47-1.47c.8-.8 1.48-1.5 1.48-1.52 0-.09-.42-1.63-.46-1.7-.04-.06-.2-.03-1.02.18-.53.13-1.2.3-1.45.4l-.48.15-.53.53-.53.53-.93.1-.93.07-.52-.5a2.7 2.7 0 0 1-.96-1.7l-.13-.6.43-.57c.68-.9.68-.9 1.46-1.1.4-.1.65-.2.83-.33.13-.099.65-.579 1.14-1.069l.9-.9-.7-.7-.7-.7-1.95.54c-1.07.3-1.96.53-1.97.53-.03 0-2.23 2.48-2.63 2.97l-.29.35.28 1.03c.16.56.3 1.16.31 1.34l.03.3-.34.23c-.37.23-2.22 1.3-2.84 1.63-.36.2-.37.2-.44.1-.08-.1-.23-.6-.32-1.03-.18-.86-.17-2.75.02-3.73a8.84 8.839 0 0 1 7.9-6.93c.43-.03.77-.08.78-.1.06-.17.5-2.999.47-3.039-.01-.02-.1-.02-.2-.03Zm3.68.67c-.2 0-.3.1-.37.38-.06.23-.46 2.42-.46 2.52 0 .04.1.11.22.16a8.51 8.499 0 0 1 2.99 2 8.38 8.379 0 0 1 2.16 3.449 6.9 6.9 0 0 1 .4 2.8c0 1.07 0 1.27-.1 1.73a9.37 9.369 0 0 1-1.76 3.769c-.32.4-.98 1.06-1.37 1.38-.38.32-1.54 1.1-1.7 1.14-.1.03-.1.06-.07.26.03.18.64 2.56.7 2.78l.06.06a12.07 12.058 0 0 0 7.27-9.4c.13-.77.13-2.58 0-3.4a11.96 11.948 0 0 0-5.73-8.578c-.7-.42-2.05-1.06-2.25-1.06Z"/></svg>
+            Follow us on Modrinth
+          </a>
+        </div>
       </div>
     </div>
     <!--
@@ -57,7 +69,7 @@
         let element = elements[i]
 
         element.addEventListener("click", () => {
-          element.style.background = "#4ade80"
+          element.classList.add("clicked")
         })
       }
     </script>
